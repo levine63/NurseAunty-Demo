@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "publicUrl": "https://hygieneheroes.berkeley.edu/nurseaunty/demo/",
+  "canonicalApp": "apps/pwa-sandbox",
+  "standaloneIncluded": false,
+  "pictures": "both",
+  "orsSlice": {
+    "path": "ors/",
+    "url": "https://hygieneheroes.berkeley.edu/nurseaunty/demo/ors/",
+    "build": "2ad9d33308"
+  },
+  "rrSlice": {
+    "path": "rr/",
+    "url": "https://hygieneheroes.berkeley.edu/nurseaunty/demo/rr/",
+    "build": "3f207ff60c"
+  },
+  "demoStoryPacks": [
+    "recovered-pr28-v0.1",
+    "pregnancy-by-month-v0.1",
+    "anc-womb-v0.2"
+  ],
+  "sourceCommit": "ce89bf05fe888817fd6dd3695efa08b2ab851591",
+  "sourceState": "clean",
+  "buildId": "ce89bf05fe88-clean"
+}
